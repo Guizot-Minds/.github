@@ -19,12 +19,17 @@ Here are the active repositories developed by **Guizot Minds**:
 | **Guizot Budget Assistant** | **[GitHub](https://github.com/Guizot-Minds/guizot-budget-assistant)** | Personal AI financial advisor & bookkeeper bot featuring hierarchical wallet/pocket accounting, OpenAI tool calling, receipt/transfer Vision OCR with confirmation flow, and PostgreSQL persistence. | Python, python-telegram-bot, OpenAI SDK, PostgreSQL (psycopg2), pytest |
 | **Guizot Trade Assistant** | **[GitHub](https://github.com/Guizot-Minds/guizot-trade-assistant)** | Unified Indonesia Stock Exchange (IDX / `.JK`) technical analyzer and multi-strategy sector screener (interactive Telegram bot + CLI) with TTL-cached market data and on-demand AI insights. | Python, python-telegram-bot, yfinance, pandas, NumPy, OpenAI SDK, pytest |
 
-### ⚡ Automation Pipelines & Browser Extensions
+### ⚡ Automation Pipelines
 
 | Project | Source Code | Description | Tech Stack |
 |---------|-------------|-------------|------------|
 | **Glabs Content Builder** | **[GitHub](https://github.com/Guizot-Minds/glabs-content-builder)** | Modular AI content generation pipeline (Scraper → LLM → Canvas renderer) that automatically creates and schedules Instagram posts with Telegram bot control. | Python, OpenAI SDK, Pillow, BeautifulSoup, APScheduler, python-telegram-bot |
 | **Glabs News Digest** | **[GitHub](https://github.com/Guizot-Minds/glabs-news-digest)** | Automated tech news aggregator that fetches 24-hour RSS feeds, summarizes top stories via LLM, and publishes digests to Telegram. | Python, feedparser, OpenAI SDK, Requests |
+
+### 🧩 Browser Extensions
+
+| Project | Source Code | Description | Tech Stack |
+|---------|-------------|-------------|------------|
 | **Zinc AI Extension** | **[GitHub](https://github.com/Guizot-Minds/zinc-ai-extension)** | Minimalist Chrome/Brave Manifest V3 Side Panel AI assistant with active-tab context, OpenAI-compatible/9router streaming, optional Agent Mode, and sandboxed HTML infographic viewer. | JavaScript, Chrome Extensions (MV3), OpenAI-compatible API |
 
 ---
